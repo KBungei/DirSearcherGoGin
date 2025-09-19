@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dir Path Searcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Directory Path Searcher</h1>
+
+        <div class="section">
+            <h2>Add Root Path</h2>
+            <input type="text" id="pathInput" placeholder="Enter directory path">
+            <button id="addPathBtn">Add Path</button>
+        </div>
+
+        <div class="section">
+            <h2>Root Paths</h2>
+            <ul id="pathsList"></ul>
+        </div>
+
+        <div class="section">
+            <h2>Search Paths</h2>
+            <input type="text" id="searchInput" placeholder="Search phrase (use > for tree, ! for exclude)">
+            <label>
+                <input type="checkbox" id="orderCheckbox"> Require order for tree search
+            </label>
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="section">
+            <h2>Search Results</h2>
+            <button id="copyAllBtn">Copy All Paths</button>
+            <ul id="resultsList"></ul>
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <p id="modalMessage">Scanning directories, please wait...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+*.exe~
+
+# Database files
+dirpaths.db
+
+# Logs
+*.log
+
+# Vendor directory (if used)
+vendor/
+
+# IDE files
+.vscode/
+.idea/

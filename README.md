@@ -1,4 +1,4 @@
-# Dir Path Searcher
+# DirSearcherGoGin
 
 This project is a directory path searcher web application built with Go and the Gin framework. It allows users to add root directory paths, watch them for changes, scan subdirectories, and perform advanced searches on the directory paths.
 
